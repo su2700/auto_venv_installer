@@ -27,7 +27,7 @@ def main():
         sys.exit(1)
 
     packages = sys.argv[1:]
-    venv_dir = Path("venv")
+    venv_dir = Path(__file__).resolve().parent / "venv" # use Root directory
 
     # Step 1: Create venv if missing
     if not venv_dir.exists():
